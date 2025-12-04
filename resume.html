@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+ <meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shruti jha Portfolio</title>
+<style>
+  body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f7f7f7;
+    color: #222;
+  }
+
+  /* NAVBAR */
+  nav {
+    background: #0f1e6b;
+    padding: 15px 40px;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+  }
+
+  nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-size: 16px;
+    font-weight: bold;
+  }
+
+  nav a:hover {
+    text-decoration: underline;
+  }
+
+  /* HERO SECTION */
+  .hero {
+    text-align: center;
+    padding: 80px 20px;
+    background: #e6e9ff;
+  }
+
+  .hero img {
+    width: 160px;
+    height: 160px;
+    border-radius: 50%;
+    border: 4px solid #0f1e6b;
+    object-fit: cover;
+  }
+
+  .hero h1 {
+    font-size: 40px;
+    margin-top: 20px;
+  }
+
+  .hero p {
+    font-size: 18px;
+    color: #444;
+  }
+
+  .btn {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 12px 25px;
+    background: #0f1e6b;
+    color: white;
+    border-radius: 5px;
+    text-decoration: none;
+  }
+
+  .btn:hover {
+    background: #0c1652;
+  }
+
+  /* SECTION STYLES */
+  section {
+    padding: 60px 60px;
+  }
+
+  h2 {
+    text-align: center;
+    margin-bottom: 30px;
+    color: #0f1e6b;
+  }
+
+  /* ABOUT */
+  .about-text {
+    max-width: 800px;
+    margin: auto;
+    text-align: center;
+    line-height: 1.6;
+  }
+
+  /* SKILLS */
+  .skills {
+    max-width: 950px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+  }
+
+  .skill-box {
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    text-align: center;
+    font-weight: bold;
+  }
+
+  /* PROJECTS */
+  .projects {
+    max-width: 1000px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+  }
+
+  .project-box {
+    background: white;
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+  }
+
+  .project-box h3 {
+    color: #0f1e6b;
+  }
+
+  /* CONTACT */
+  .contact {
+    text-align: center;
+  }
+
+  .contact a {
+    color: #0f1e6b;
+    font-size: 18px;
+    text-decoration: none;
+    display: block;
+    margin-top: 8px;
+  }
+
+  /* RESPONSIVE */
+  @media(max-width: 850px) {
+    .skills, .projects {
+      grid-template-columns: 1fr;
+    }
+    nav {
+      flex-direction: column;
+    }
+  }
+
+</style>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav>
+  <div class="logo">Shruti Jha</div>
+  <div>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section id="home" class="hero">
+  <img src="C:\Users\KIIT0001\Desktop\phone photo\IMG_20240622_175055_386.webp"alt="Shruti Photo">
+  <h1>Hello, I'm Shruti 👋</h1>
+  <p>Computer Science Student | Aspiring Data Analyst | Tech Enthusiast</p>
+  <a href="#projects" class="btn">View My Work</a>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+  <h2>About Me</h2>
+  <p class="about-text">
+    I am a passionate Computer Science student with skills in Python, Data Analytics, HTML,
+    CSS, and machine learning basics. I enjoy solving real-world problems, learning new
+    technologies, and building meaningful projects. My strengths include communication,
+    teamwork, and a continuous growth mindset.
+  </p>
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+  <h2>Skills</h2>
+  <div class="skills">
+    <div class="skill-box">Python</div>
+    <div class="skill-box">HTML & CSS</div>
+    <div class="skill-box">Data Analytics</div>
+    <div class="skill-box">Machine Learning Basics</div>
+    <div class="skill-box">Communication</div>
+    <div class="skill-box">Teamwork</div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects">
+  <h2>Projects</h2>
+  <div class="projects">
+    
+    <div class="project-box">
+      <h3>Data Analytics Project</h3>
+      <p>Analysed real-world datasets using Pandas and NumPy, created visualizations 
+         and implemented ML models for prediction.</p>
+    </div>
+
+    <div class="project-box">
+      <h3>Portfolio Website</h3>
+      <p>A responsive and modern personal portfolio built using HTML, CSS.</p>
+    </div>
+
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <h2>Contact</h2>
+  <div class="contact">
+    <p>Email me:</p>
+    <a href="mailto:shruti60085@gmail.com">shruti60085@gmail.com</a>
+
+    <p>Let's connect:</p>
+    <a href="https://www.linkedin.com/in/your-linkedin" target="_blank">LinkedIn</a>
+    <a href="https://github.com/sj6085 "target="_blank">GitHub</a>
+  </div>
+</section>
+</body>
+</html>
